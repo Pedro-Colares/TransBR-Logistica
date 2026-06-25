@@ -1,6 +1,8 @@
 package com.gmail.colaresp47.transbr_logistica;
 
-public class Motorista {
+import java.io.Serializable;
+
+public class Motorista implements Serializable {
     
     private String nome, cnh;
     private boolean MOPP;

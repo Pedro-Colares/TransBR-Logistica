@@ -1,6 +1,8 @@
 package com.gmail.colaresp47.transbr_logistica;
 
-public abstract class Carga {
+import java.io.Serializable;
+
+public abstract class Carga implements Serializable {
     
     protected int tipo;
     protected double peso;

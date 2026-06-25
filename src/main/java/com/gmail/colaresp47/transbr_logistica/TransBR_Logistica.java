@@ -149,7 +149,7 @@ public class TransBR_Logistica {
         System.out.println("--- Cadastrar Viagem ---");
         System.out.println("Vieculos: ");
         listarVeiculos();
-        System.out.println("Escolha o veiculos: ");
+        System.out.println("Escolha o veiculo: ");
         int v = sc.nextInt();
         
         System.out.println("--- Cadastrar Viagem ---");

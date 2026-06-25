@@ -57,11 +57,11 @@ public class GerenciadorLogistica implements Serializable {
     public void salvarDados(){
         
         try{
-            ObjectOutputStream out = new ObjectOutputStream
-            (new FileOutputStream("transbr_dados.dat"));
+            FileOutputStream arquivo = new FileOutputStream("transbr_dados.dat");
+            ObjectOutputStream saida = new ObjectOutputStream(arquivo);
             
-            out.writeObject(this);
-            out.close();
+            saida.writeObject(this);
+            saida.close();
             
             System.out.println("Dados salvos com sucesso");
             

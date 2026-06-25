@@ -1,6 +1,8 @@
 package com.gmail.colaresp47.transbr_logistica;
 
-public abstract class Veiculo {
+import java.io.Serializable;
+
+public abstract class Veiculo implements Serializable {
     
     protected int modelo;
     protected String placa;
