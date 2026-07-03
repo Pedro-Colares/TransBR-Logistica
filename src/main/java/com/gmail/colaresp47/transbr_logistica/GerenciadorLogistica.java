@@ -38,11 +38,25 @@ public class GerenciadorLogistica implements Serializable {
         return listaViagens;
     }
     
-    public void adicionarMotorista(Motorista m) {
+    public void adicionarMotorista(Motorista m) throws DadosRepetidosException{
+        
+        for(Motorista motorista: listaMotoristas){
+            if(motorista.getCnh().equals(m.getCnh())){
+                throw new DadosRepetidosException("CNH ja cadastrada.");
+            }
+        }
+        
         listaMotoristas.add(m);
     }
 
-    public void adicionarVeiculo(Veiculo v) {
+    public void adicionarVeiculo(Veiculo v) throws DadosRepetidosException{
+        
+        for(Veiculo veiculo: listaVeiculos){
+            if(veiculo.getPlaca().equals(v.getPlaca())){
+                throw new DadosRepetidosException("Placa ja cadastrada.");
+            }
+        }
+        
         listaVeiculos.add(v);
     }
 

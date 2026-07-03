@@ -62,8 +62,14 @@ public class TransBR_Logistica {
         int resposta = sc.nextInt();
         boolean mopp = (resposta == 1);
         Motorista m = new Motorista(nome, cnh, mopp);
-        gl.adicionarMotorista(m);
-        System.out.println("Motorista cadastrado!\n");
+        
+        
+        try{
+            gl.adicionarMotorista(m);
+            System.out.println("Motorista cadastrado!\n");
+        }catch(DadosRepetidosException e){
+            System.out.println("Erro: " + e.getMessage());
+        }
         
     }
     
@@ -89,8 +95,13 @@ public class TransBR_Logistica {
                     pesoMaximo);
         }
         
-        gl.adicionarVeiculo(veiculo);
-        System.out.println("Veiculo cadastrado!\n");
+        try{
+            gl.adicionarVeiculo(veiculo);
+            System.out.println("Veiculo cadastrado!\n");
+        }catch(DadosRepetidosException e){
+            System.out.println("Erro: " + e.getMessage());
+        }
+        
         
     }
     
